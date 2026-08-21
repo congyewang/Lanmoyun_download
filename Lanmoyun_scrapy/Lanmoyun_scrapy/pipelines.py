@@ -17,7 +17,7 @@ class LanmoyunScrapyPipeline(object):
         curr = item["curr"]
         global s
         s += 1
-        self.file.write(f'{s}、{title[0]}()\n')
+        self.file.write(f'{s}、{"".join(title)}()\n')
         for i in range(len(ans_sum)):
             self.file.write(f'{chr(65 + i)}、{ans_sum[i]}\n')
         self.file.write(f'正确答案:{"".join(curr)}\n')

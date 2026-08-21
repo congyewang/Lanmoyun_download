@@ -39,7 +39,7 @@ class LanmoyunSpider(Spider):
         # 读取每题位置
         for i in range(len(txt)):
             title = txt[i].xpath(
-                './/pre[@class="color-33 topic-subject"]/text()').extract()
+                ".//*[contains(@class, 'topic-subject')]//text()").extract()
 
             curr = txt[i].xpath(
                 './/div[@class="true-rate"]//span[@style="color:#07AC6C;"]/text()'
