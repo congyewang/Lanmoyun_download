@@ -57,7 +57,7 @@ def main():
                 with open('Sum.txt', 'a+') as f:
                     for i in range(len(title)):
                         s += 1
-                        f.write(f'{s}、{title[i][0]}\n')
+                        f.write(f'{s}、{"".join(title[i])}\n')
                         for j in range(len(ans_sum[i])):
                             f.write(f'{chr(65 + j)}、{ans_sum[i][j][0]}\n')
                         f.write(f'{"".join(curr[i])}\n\n')

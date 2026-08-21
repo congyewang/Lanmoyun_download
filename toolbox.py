@@ -59,7 +59,7 @@ class Toolbox:
         try:
             for i in range(len(html.xpath('/html/body/div[3]/div[2]/div[4]/div'))):
                 title.append(html.xpath(
-                    f'/html/body/div[3]/div[2]/div[4]/div[{i + 1}]/div[1]/div/div[1]/div/div[3]/pre/text()'))
+                    f'/html/body/div[3]/div[2]/div[4]/div[{i + 1}]/div[1]/div/div[1]/div/div[3]//text()'))
                 ans = []
                 for j in range(len(html.xpath(f'/html/body/div[3]/div[2]/div[4]/div[{i + 1}]/div[1]/div/div[3]/div'))):
                     ans.append(html.xpath(
